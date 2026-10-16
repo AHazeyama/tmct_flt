@@ -5,17 +5,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="e992b830-3d9d-444b-9fc9-697ee8664ea9" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/docs/02_Development.md" beforeDir="false" afterPath="$PROJECT_DIR$/docs/02_Development.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/docs/03_Verification.md" beforeDir="false" afterPath="$PROJECT_DIR$/docs/03_Verification.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/docs/APP_Initialize.md" beforeDir="false" afterPath="$PROJECT_DIR$/docs/APP_Initialize.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/docs/M_legend.md" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/docs/assets/env/M_button.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/docs/assets/env/M_comment.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/docs/assets/env/M_key.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/docs/assets/env/M_legend.png" beforeDir="false" afterPath="$PROJECT_DIR$/docs/assets/env/M_legend.png" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/docs/assets/env/M_menu.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/docs/assets/env/M_text.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/tmct_flt_AndroidStudio.md" beforeDir="false" afterPath="$PROJECT_DIR$/tmct_flt_AndroidStudio.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/EXPERIA10IV_tmct_flt.png" beforeDir="false" afterPath="$PROJECT_DIR$/assets/EXPERIA10IV_tmct_flt.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/assets/EXPERIA10IV_tmct_flt.png" beforeDir="false" afterPath="$PROJECT_DIR$/docs/assets/EXPERIA10IV_tmct_flt.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/assets/env/M_SHELL_PoewrShell.png" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
